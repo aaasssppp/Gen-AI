@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+genaienv/
+venv/
+env/
+
+# Environment Variables
+.env
+
+# FAISS Vector Store
+faiss_index/
+
+# Optional: Ignore uploaded PDFs
+# Uncomment if PDFs are large or confidential
+# pdfs/
+
+# VS Code
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
